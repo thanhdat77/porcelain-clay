@@ -6,9 +6,9 @@ Inspired by [Catppuccin's Style Guide](https://github.com/catppuccin/catppuccin/
 
 ## 1. Design Principles
 
-1. **Low-glare warm canvas**: Never pure `#FFFFFF`. The primary canvas is unglazed warm porcelain (`#FAFAF7`), stepped gently through `surface` (`#F2EFE9`) and `overlay` (`#E5DFD5`) to create depth without heavy drop shadows.
+1. **Warm porcelain, cool glaze**: Keep the canvas warm and low-glare (`#FAFAF7`, `#F2EFE9`, `#E5DFD5`). Balance it with cool, restrained blues, teals and greens in high-frequency code and interface content. The more often a color appears, the quieter and cooler it should feel; verify readability on the actual surface.
 2. **WCAG AA contrast by default**: Unlike typical pastel light themes where "bright" ANSI colors wash out against white, Porcelain & Clay **deepens** its Bright ANSI (8–15) slots (`#A13828`, `#3B6B49`, `#805519`, `#2A547A`, `#7A3F61`, `#266161`) so bold terminal output is *crisper*, never dimmer.
-3. **Two-tone ceramic identity**:
+3. **A measured ceramic identity**: Use terracotta sparingly for focus and identity; reserve red primarily for errors and destructive states. This is a direction for every port, not a claim that all existing mappings already follow it.
    - **Terracotta (`#9E5A3C`, 5.04:1)** anchors active focus, cursors, and primary prompts.
    - **Smoky Glaze (`#546E7A`, 5.16:1)** balances warmth across types, badges, and secondary marks.
    - **Beige Clay (`#B59B80`)** stays strictly decorative (inactive borders, dividers, subtle rules)—never used for body text.
@@ -34,13 +34,13 @@ Inspired by [Catppuccin's Style Guide](https://github.com/catppuccin/catppuccin/
 
 | Syntax / LSP Role | Token | Hex | Rationale |
 | --- | --- | --- | --- |
-| Keywords, control flow (`if`, `return`, `fn`, `match`) | `ansi.bright.magenta` | `#7A3F61` | Deep plum glaze separates control flow cleanly from terracotta constants |
+| Keywords, control flow (`if`, `return`, `fn`, `match`) | `ansi.bright.cyan` | `#266161` | Deep teal balances the warm porcelain canvas |
 | Functions & methods | `ansi.normal.blue` / `bright.blue` | `#3B668C` / `#2A547A` | Classic cobalt brushwork on porcelain |
 | Types, traits, interfaces, classes | `ui.mark` | `#546E7A` | Smoky blue-slate distinguishes structural types from callable functions |
 | Built-ins, modules, namespaces, macros | `ansi.normal.cyan` | `#367373` | Deep teal glaze |
 | Strings & character literals | `ansi.normal.green` | `#4E7A5B` | Calm celadon leaf |
 | Escape sequences & regex | `ansi.bright.cyan` | `#266161` | High-contrast teal inside string spans |
-| Numbers, booleans, constants, enums | `ui.accent` | `#9E5A3C` | Warm terracotta anchor for literal values |
+| Numbers, booleans, constants, enums | `ansi.bright.magenta` | `#7A3F61` | Plum literals stay distinct from teal control flow without repeating the terracotta UI accent |
 | Parameters & attributes/annotations | `ansi.bright.yellow` | `#805519` | Fired ochre stands apart from local variables (`#2E2A26`) |
 | Properties & fields | `ui.subtext` | `#575049` | Subtle distinction from standalone identifiers without rainbow noise |
 | Operators & punctuation | `ui.subtext` | `#575049` | Keeps structural syntax quieter than identifiers |

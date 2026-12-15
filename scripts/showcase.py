@@ -73,7 +73,7 @@ def render(p):
 def render_nested(p):
     ui = {k: v['hex'] for k, v in p['ui'].items()}
     sem = p['semantic']
-    rainbow = [ui['accent'], sem['function'], sem['string'], sem['keyword'], sem['builtin'], sem['parameter']]
+    rainbow = [sem['function'], sem['keyword'], sem['string'], sem['number'], ui['mark'], sem['method']]
     # Identical source in both panels: only bracket colors change.
     lines = [
         'const kiln = {',

@@ -12,9 +12,17 @@
 
 **Warm porcelain. Fired terracotta. Smoky ceramic glazes.**
 
-A light color scheme for code, terminals, and the desktop. An off-white canvas and charcoal text do the everyday work; restrained clay, celadon, cobalt, and plum accents make structure easy to follow.
+A light color scheme for code, terminals, and the desktop. **Warm canvas, cool code:** porcelain surfaces and terracotta UI focus balanced by teal keywords, cobalt functions, smoky-blue types, celadon strings, and plum literals.
 
 **One light palette. No dark variant yet.** Start with the preview below before installing anything.
+
+## Design philosophy
+
+> Warm as porcelain, cool as glaze, with terracotta used sparingly.
+
+Porcelain & Clay balances warm ceramic surfaces with cooler colors in the content you see most. The canvas stays soft and warm; blue, teal, and celadon give code and interface details a calmer counterweight. Terracotta draws the eye to focus and identity instead of coloring everything. Red is reserved primarily for errors and destructive states.
+
+**The more often a color appears, the quieter and cooler it should feel.** Warm accents become more meaningful when used with restraint. This is a guiding principle across integrations, not a guarantee that every existing port has already been remapped.
 
 ## Preview
 
@@ -27,7 +35,7 @@ A light color scheme for code, terminals, and the desktop. An off-white canvas a
 ![The same deeply nested code with current single-color brackets on the left and proposed rainbow brackets on the right](assets/nested-brackets.svg)
 
 - **Left: current theme.** All bracket levels use `#575049`; indentation and matching-pair highlighting help navigation.
-- **Right: proposed rainbow treatment.** Six nesting levels cycle through Terracotta, Cobalt, Celadon, Plum, Teal, and Ochre. Each opening bracket and its matching closing bracket share a color.
+- **Right: proposed rainbow treatment.** Six nesting levels cycle through Cobalt, Teal, Celadon, Plum, Smoky Glaze, and Deep Cobalt. Each opening bracket and its matching closing bracket share a color.
 - Object, array, and function-call nesting are shown together. Brackets inside strings remain string-colored and do not change nesting depth.
 - This compares **bracket colors only**, not full JavaScript syntax highlighting. Rainbow is **not enabled** by the theme or these images; it would need a separate bracket-highlighting integration.
 
@@ -67,7 +75,7 @@ These are the visual examples currently available, not screenshots of every supp
 | Cream Porcelain | `#F2EFE9` | Panels, status bars, cursor line |
 | Light Clay | `#E5DFD5` | Raised surfaces, menus, subtle structure |
 | Warm Selection | `#E8DFD3` | Selected text and active rows |
-| Terracotta | `#9E5A3C` | Cursor, focus, prompts, numeric literals |
+| Terracotta | `#9E5A3C` | Cursor, focus, prompts — not numeric literals |
 | Beige Clay | `#B59B80` | Decorative borders and dividers, not body text |
 | Smoky Glaze | `#546E7A` | Types and secondary accents |
 | Charcoal Clay | `#2E2A26` | Main text and identifiers |
@@ -95,11 +103,11 @@ The illustration above shows these roles in context. GitHub's own fenced-code hi
 
 | Example | Role | Color |
 | --- | --- | --- |
-| `if`, `return`, `function` | Keywords | Deep Plum · `#7A3F61` |
+| `if`, `return`, `function` | Keywords | Deep Teal · `#266161` |
 | `fire()` | Functions | Cobalt Glaze · `#3B668C` |
 | `Vessel` | Types | Smoky Glaze · `#546E7A` |
 | `"smoky celadon"` | Strings | Celadon Leaf · `#4E7A5B` |
-| `1280`, `true` | Numbers and constants | Terracotta · `#9E5A3C` |
+| `1280`, `true` | Numbers and constants | Deep Plum · `#7A3F61` |
 | Function arguments | Parameters | Fired Ochre · `#805519` |
 | Modules and built-ins | Built-in roles | Teal Glaze · `#367373` |
 | `-- a quiet note` | Comments | Warm Stone · `#7A7066` |
