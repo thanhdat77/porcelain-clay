@@ -45,7 +45,7 @@ Warm surfaces balance cooler code; terracotta is reserved for emphasis. The them
 | **Omarchy** | [Desktop theme and wallpapers](https://github.com/thanhdat77/omarchy-porcelain-clay-theme) |
 | **Herdr** | [Theme and instructions](ports/herdr) |
 | **Terminals** | [Ghostty](ports/ghostty) · [Foot](ports/foot) · [Alacritty](ports/alacritty) · [Kitty](ports/kitty) |
-| **Neovim** | Companion plugin is local and not yet published; see [local setup](docs/guide.md#try-neovim-locally) |
+| **Neovim** | [porcelain-clay.nvim](https://github.com/thanhdat77/porcelain-clay.nvim) · [local setup](docs/guide.md#try-neovim-locally) |
 
 On Omarchy, use its native theme generation rather than layering standalone terminal ports over it. Herdr Desktop's standalone JSON import has not been verified.
 

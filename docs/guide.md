@@ -131,7 +131,7 @@ Charcoal on the selection background is **10.80:1**. These are specific color-pa
 
 | Integration | Files / location | Availability |
 | --- | --- | --- |
-| Neovim | Companion `../porcelain-clay.nvim` repository | Local plugin; separate from this hub |
+| Neovim | [porcelain-clay.nvim](https://github.com/thanhdat77/porcelain-clay.nvim) | Separate public plugin |
 | Omarchy | [omarchy-porcelain-clay-theme](https://github.com/thanhdat77/omarchy-porcelain-clay-theme) | Existing public desktop theme |
 | Herdr | [Theme tokens](../ports/herdr/porcelain-clay.toml) · [instructions](../ports/herdr) | Generated configuration |
 | Herdr Desktop | [JSON palette](../ports/herdr/herdr-app.json) | Payload provided; standalone import not verified |
@@ -140,7 +140,7 @@ Charcoal on the selection background is **10.80:1**. These are specific color-pa
 | Alacritty | [TOML theme](../ports/alacritty/porcelain-clay.toml) · [instructions](../ports/alacritty) | Generated configuration |
 | Kitty | [Theme file](../ports/kitty/porcelain-clay.conf) · [instructions](../ports/kitty) | Generated configuration |
 
-> This hub is an initial preview, not a tagged release. The Neovim companion is still local and has not been published. Generated terminal configs are not a claim that every application has been visually tested.
+> This hub is an initial preview, not a tagged release. Generated terminal configs are not a claim that every application has been visually tested.
 
 ### Try Neovim locally
 
