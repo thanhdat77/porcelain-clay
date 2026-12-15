@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="415" viewBox="0 0 960 415">
+<rect width="960" height="415" rx="14" fill="#FAFAF7"/>
+<rect x="24" y="24" width="912" height="42" rx="6" fill="#F2EFE9"/>
+<text x="44" y="51" fill="#9E5A3C" font-family="DejaVu Sans Mono, monospace" font-size="17">RUST</text>
+<text x="44" y="105" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#7A7066">/// A fired ceramic vessel.</tspan>
+</text>
+<text x="44" y="135" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#805519">#[derive(Debug)]</tspan>
+</text>
+<text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#266161">struct </tspan>
+<tspan fill="#546E7A">Vessel</tspan>
+<tspan fill="#575049"> {</tspan>
+</text>
+<text x="44" y="195" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#2E2A26">    name: </tspan>
+<tspan fill="#546E7A">String</tspan>
+<tspan fill="#575049">,</tspan>
+</text>
+<text x="44" y="225" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#2E2A26">    temperature: </tspan>
+<tspan fill="#546E7A">u16</tspan>
+<tspan fill="#575049">,</tspan>
+</text>
+<text x="44" y="255" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#575049">}</tspan>
+</text>
+<text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#266161">fn </tspan>
+<tspan fill="#3B668C">fire</tspan>
+<tspan fill="#2E2A26">(vessel: &amp;</tspan>
+<tspan fill="#546E7A">Vessel</tspan>
+<tspan fill="#575049">) -&gt; </tspan>
+<tspan fill="#546E7A">bool</tspan>
+<tspan fill="#575049"> {</tspan>
+</text>
+<text x="44" y="315" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#2E2A26">    vessel.temperature &gt;= </tspan>
+<tspan fill="#7A3F61">1200</tspan>
+</text>
+<text x="44" y="345" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
+<tspan fill="#575049">}</tspan>
+</text>
+</svg>

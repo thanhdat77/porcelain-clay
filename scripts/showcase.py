@@ -134,9 +134,62 @@ def render_nested(p):
     return '\n'.join(parts)
 
 
+def render_code(p, title, lines):
+    colors = {**{k: v['hex'] for k, v in p['ui'].items()}, **p['semantic']}
+    height = 145 + len(lines) * 30
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" viewBox="0 0 960 {height}">',
+             f'<rect width="960" height="{height}" rx="14" fill="{colors["base"]}"/>',
+             f'<rect x="24" y="24" width="912" height="42" rx="6" fill="{colors["surface"]}"/>',
+             f'<text x="44" y="51" fill="{colors["accent"]}" font-family="DejaVu Sans Mono, monospace" font-size="17">{escape(title)}</text>']
+    for row, spans in enumerate(lines):
+        parts.append(f'<text x="44" y="{105 + row * 30}" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">')
+        parts.extend(f'<tspan fill="{colors[role]}">{escape(value)}</tspan>' for value, role in spans)
+        parts.append('</text>')
+    parts.append('</svg>\n')
+    return '\n'.join(parts)
+
+
+CODE_EXAMPLES = {
+    'python': [
+        [('# A quiet morning at the kiln', 'comment')],
+        [('from ', 'keyword'), ('dataclasses ', 'builtin'), ('import ', 'keyword'), ('dataclass', 'type')],
+        [('@dataclass', 'parameter')],
+        [('class ', 'keyword'), ('Vessel', 'type'), (':', 'operator')],
+        [('    name: ', 'text'), ('str', 'type')],
+        [('    temperature: ', 'text'), ('int', 'type'), (' = ', 'operator'), ('1280', 'number')],
+        [('    def ', 'keyword'), ('ready', 'function'), ('(self) -> ', 'operator'), ('bool', 'type'), (':', 'operator')],
+        [('        return ', 'keyword'), ('self.temperature >= ', 'text'), ('1200', 'number')],
+        [('print', 'function'), ('(', 'operator'), ('"glaze is ready"', 'string'), (')', 'operator')],
+    ],
+    'typescript': [
+        [('// A small palette for the studio', 'comment')],
+        [('type ', 'keyword'), ('Glaze', 'type'), (' = { name: ', 'text'), ('string', 'type'), ('; fired: ', 'text'), ('boolean', 'type'), (' };', 'operator')],
+        [('const ', 'keyword'), ('glazes: ', 'text'), ('Glaze', 'type'), ('[] = [', 'operator')],
+        [('  { name: ', 'text'), ('"celadon"', 'string'), (', fired: ', 'operator'), ('true', 'constant'), (' },', 'operator')],
+        [('  { name: ', 'text'), ('"cobalt"', 'string'), (', fired: ', 'operator'), ('false', 'constant'), (' },', 'operator')],
+        [('];', 'operator')],
+        [('const ', 'keyword'), ('ready = glazes.', 'text'), ('filter', 'function'), ('((glaze) => glaze.fired);', 'text')],
+        [('console.', 'builtin'), ('log', 'function'), ('(', 'operator'), ('"Ready:"', 'string'), (', ready.length);', 'text')],
+    ],
+    'rust': [
+        [('/// A fired ceramic vessel.', 'comment')],
+        [('#[derive(Debug)]', 'parameter')],
+        [('struct ', 'keyword'), ('Vessel', 'type'), (' {', 'operator')],
+        [('    name: ', 'text'), ('String', 'type'), (',', 'operator')],
+        [('    temperature: ', 'text'), ('u16', 'type'), (',', 'operator')],
+        [('}', 'operator')],
+        [('fn ', 'keyword'), ('fire', 'function'), ('(vessel: &', 'text'), ('Vessel', 'type'), (') -> ', 'operator'), ('bool', 'type'), (' {', 'operator')],
+        [('    vessel.temperature >= ', 'text'), ('1200', 'number')],
+        [('}', 'operator')],
+    ],
+}
+
+
 def main():
     palette = json.loads((ROOT / 'palette.json').read_text())
     outputs = {'showcase.svg': render(palette), 'nested-brackets.svg': render_nested(palette)}
+    for name, lines in CODE_EXAMPLES.items():
+        outputs[f'code-{name}.svg'] = render_code(palette, name.upper(), lines)
     for name, content in outputs.items():
         path = ROOT / 'assets' / name
         if '--check' in sys.argv:
@@ -144,7 +197,7 @@ def main():
                 raise SystemExit('Showcase is stale: run python3 scripts/showcase.py')
         else:
             path.write_text(content)
-    print('OK: previews match palette.json' if '--check' in sys.argv else 'Generated 2 preview SVGs')
+    print('OK: previews match palette.json' if '--check' in sys.argv else f'Generated {len(outputs)} preview SVGs')
 
 
 if __name__ == '__main__':
