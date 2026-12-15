@@ -1,0 +1,110 @@
+{
+  "name": "Porcelain & Clay",
+  "slug": "porcelain-clay",
+  "version": "1.0.0",
+  "author": "thanhdat77",
+  "license": "MIT",
+  "mode": "light",
+  "tagline": "Warm porcelain surfaces, terracotta anchors, and smoky ceramic glazes for calm daytime coding.",
+  "ui": {
+    "base": {
+      "hex": "#FAFAF7",
+      "name": "Porcelain",
+      "role": "Primary canvas / editor & terminal background"
+    },
+    "surface": {
+      "hex": "#F2EFE9",
+      "name": "Cream Porcelain",
+      "role": "Surface 1 — status bars, sidebars, panels, cursorline"
+    },
+    "overlay": {
+      "hex": "#E5DFD5",
+      "name": "Light Clay",
+      "role": "Surface 2 — cards, popups, floats, tab tracks"
+    },
+    "selection": {
+      "hex": "#E8DFD3",
+      "name": "Warm Selection",
+      "contrast_with_text": "10.8:1",
+      "role": "Visual selection & active row fill"
+    },
+    "subtle": {
+      "hex": "#B59B80",
+      "name": "Beige Clay",
+      "role": "Soft accent — inactive borders, dividers, decorative strokes"
+    },
+    "muted": {
+      "hex": "#7A7066",
+      "name": "Warm Stone",
+      "contrast_on_base": "4.63:1",
+      "role": "Comments, line numbers, placeholders, dimmed hints"
+    },
+    "subtext": {
+      "hex": "#575049",
+      "name": "Kiln Ash",
+      "contrast_on_base": "7.61:1",
+      "role": "Secondary UI text, operators, punctuation, light-safe white"
+    },
+    "text": {
+      "hex": "#2E2A26",
+      "name": "Charcoal Clay",
+      "contrast_on_base": "13.6:1",
+      "role": "Primary body & code text"
+    },
+    "accent": {
+      "hex": "#9E5A3C",
+      "name": "Terracotta",
+      "contrast_on_base": "5.04:1",
+      "role": "Primary accent, active borders, cursor, prompts"
+    },
+    "mark": {
+      "hex": "#546E7A",
+      "name": "Smoky Glaze",
+      "contrast_on_base": "5.16:1",
+      "role": "Secondary accent, badges, types, icon details"
+    }
+  },
+  "ansi": {
+    "normal": {
+      "black":   { "index": 0, "hex": "#2E2A26", "name": "Charcoal Clay" },
+      "red":     { "index": 1, "hex": "#B84A39", "name": "Cinnabar Clay" },
+      "green":   { "index": 2, "hex": "#4E7A5B", "name": "Celadon Leaf" },
+      "yellow":  { "index": 3, "hex": "#946728", "name": "Raw Ochre" },
+      "blue":    { "index": 4, "hex": "#3B668C", "name": "Cobalt Glaze" },
+      "magenta": { "index": 5, "hex": "#8C5675", "name": "Plum Glaze" },
+      "cyan":    { "index": 6, "hex": "#367373", "name": "Teal Glaze" },
+      "white":   { "index": 7, "hex": "#575049", "name": "Kiln Ash" }
+    },
+    "bright": {
+      "black":   { "index": 8,  "hex": "#7A7066", "name": "Warm Stone" },
+      "red":     { "index": 9,  "hex": "#A13828", "name": "Deep Cinnabar" },
+      "green":   { "index": 10, "hex": "#3B6B49", "name": "Deep Celadon" },
+      "yellow":  { "index": 11, "hex": "#805519", "name": "Fired Ochre" },
+      "blue":    { "index": 12, "hex": "#2A547A", "name": "Deep Cobalt" },
+      "magenta": { "index": 13, "hex": "#7A3F61", "name": "Deep Plum" },
+      "cyan":    { "index": 14, "hex": "#266161", "name": "Deep Teal" },
+      "white":   { "index": 15, "hex": "#2E2A26", "name": "Charcoal Ink" }
+    }
+  },
+  "semantic": {
+    "cursor": "#9E5A3C",
+    "cursor_text": "#FAFAF7",
+    "keyword": "#7A3F61",
+    "function": "#3B668C",
+    "method": "#2A547A",
+    "string": "#4E7A5B",
+    "number": "#9E5A3C",
+    "constant": "#9E5A3C",
+    "type": "#546E7A",
+    "builtin": "#367373",
+    "parameter": "#805519",
+    "property": "#575049",
+    "operator": "#575049",
+    "comment": "#7A7066",
+    "error": "#B84A39",
+    "warning": "#946728",
+    "info": "#3B668C",
+    "hint": "#367373",
+    "ok": "#4E7A5B"
+  }
+}

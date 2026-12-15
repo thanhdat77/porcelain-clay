@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468">
+  <rect width="960" height="468" rx="14" fill="#FAFAF7" stroke="#E5DFD5" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+    <text x="24" y="34" fill="#2E2A26" font-size="15" font-weight="700">UI &amp; Semantic Roles</text>
+    <g>
+      <rect x="24" y="48" width="172" height="58" rx="8" fill="#9E5A3C" stroke="#D6CEC2"/>
+      <text x="24" y="125" fill="#2E2A26" font-size="13" font-weight="600">Terracotta · Accent</text>
+      <text x="24" y="143" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#9E5A3C</text>
+    </g>
+    <g>
+      <rect x="208" y="48" width="172" height="58" rx="8" fill="#B59B80" stroke="#D6CEC2"/>
+      <text x="208" y="125" fill="#2E2A26" font-size="13" font-weight="600">Beige Clay · Subtle</text>
+      <text x="208" y="143" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#B59B80</text>
+    </g>
+    <g>
+      <rect x="392" y="48" width="172" height="58" rx="8" fill="#546E7A" stroke="#D6CEC2"/>
+      <text x="392" y="125" fill="#2E2A26" font-size="13" font-weight="600">Smoky Glaze · Mark</text>
+      <text x="392" y="143" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#546E7A</text>
+    </g>
+    <g>
+      <rect x="576" y="48" width="172" height="58" rx="8" fill="#2E2A26" stroke="#D6CEC2"/>
+      <text x="576" y="125" fill="#2E2A26" font-size="13" font-weight="600">Charcoal · Text</text>
+      <text x="576" y="143" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#2E2A26</text>
+    </g>
+    <g>
+      <rect x="760" y="48" width="172" height="58" rx="8" fill="#7A7066" stroke="#D6CEC2"/>
+      <text x="760" y="125" fill="#2E2A26" font-size="13" font-weight="600">Warm Stone · Muted</text>
+      <text x="760" y="143" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#7A7066</text>
+    </g>
+    <g>
+      <rect x="24" y="164" width="172" height="58" rx="8" fill="#FAFAF7" stroke="#D6CEC2"/>
+      <text x="24" y="241" fill="#2E2A26" font-size="13" font-weight="600">Porcelain · Base</text>
+      <text x="24" y="259" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#FAFAF7</text>
+    </g>
+    <g>
+      <rect x="208" y="164" width="172" height="58" rx="8" fill="#F2EFE9" stroke="#D6CEC2"/>
+      <text x="208" y="241" fill="#2E2A26" font-size="13" font-weight="600">Cream · Surface 1</text>
+      <text x="208" y="259" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#F2EFE9</text>
+    </g>
+    <g>
+      <rect x="392" y="164" width="172" height="58" rx="8" fill="#E5DFD5" stroke="#D6CEC2"/>
+      <text x="392" y="241" fill="#2E2A26" font-size="13" font-weight="600">Light Clay · Surface 2</text>
+      <text x="392" y="259" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#E5DFD5</text>
+    </g>
+    <g>
+      <rect x="576" y="164" width="172" height="58" rx="8" fill="#E8DFD3" stroke="#D6CEC2"/>
+      <text x="576" y="241" fill="#2E2A26" font-size="13" font-weight="600">Warm Selection</text>
+      <text x="576" y="259" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#E8DFD3</text>
+    </g>
+    <g>
+      <rect x="760" y="164" width="172" height="58" rx="8" fill="#575049" stroke="#D6CEC2"/>
+      <text x="760" y="241" fill="#2E2A26" font-size="13" font-weight="600">Kiln Ash · Subtext</text>
+      <text x="760" y="259" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#575049</text>
+    </g>
+    <text x="24" y="302" fill="#2E2A26" font-size="15" font-weight="700">Terminal ANSI 0–15 (Normal / Light-Safe Bright)</text>
+    <g>
+      <rect x="24" y="318" width="104" height="42" rx="6" fill="#2E2A26" stroke="#D6CEC2"/>
+      <rect x="24" y="366" width="104" height="42" rx="6" fill="#7A7066" stroke="#D6CEC2"/>
+      <text x="24" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">Black</text>
+      <text x="24" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#2E2A26 · #7A7066</text>
+    </g>
+    <g>
+      <rect x="139" y="318" width="104" height="42" rx="6" fill="#B84A39" stroke="#D6CEC2"/>
+      <rect x="139" y="366" width="104" height="42" rx="6" fill="#A13828" stroke="#D6CEC2"/>
+      <text x="139" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">Red</text>
+      <text x="139" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#B84A39 · #A13828</text>
+    </g>
+    <g>
+      <rect x="254" y="318" width="104" height="42" rx="6" fill="#4E7A5B" stroke="#D6CEC2"/>
+      <rect x="254" y="366" width="104" height="42" rx="6" fill="#3B6B49" stroke="#D6CEC2"/>
+      <text x="254" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">Green</text>
+      <text x="254" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#4E7A5B · #3B6B49</text>
+    </g>
+    <g>
+      <rect x="369" y="318" width="104" height="42" rx="6" fill="#946728" stroke="#D6CEC2"/>
+      <rect x="369" y="366" width="104" height="42" rx="6" fill="#805519" stroke="#D6CEC2"/>
+      <text x="369" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">Yellow</text>
+      <text x="369" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#946728 · #805519</text>
+    </g>
+    <g>
+      <rect x="484" y="318" width="104" height="42" rx="6" fill="#3B668C" stroke="#D6CEC2"/>
+      <rect x="484" y="366" width="104" height="42" rx="6" fill="#2A547A" stroke="#D6CEC2"/>
+      <text x="484" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">Blue</text>
+      <text x="484" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#3B668C · #2A547A</text>
+    </g>
+    <g>
+      <rect x="599" y="318" width="104" height="42" rx="6" fill="#8C5675" stroke="#D6CEC2"/>
+      <rect x="599" y="366" width="104" height="42" rx="6" fill="#7A3F61" stroke="#D6CEC2"/>
+      <text x="599" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">Magenta</text>
+      <text x="599" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#8C5675 · #7A3F61</text>
+    </g>
+    <g>
+      <rect x="714" y="318" width="104" height="42" rx="6" fill="#367373" stroke="#D6CEC2"/>
+      <rect x="714" y="366" width="104" height="42" rx="6" fill="#266161" stroke="#D6CEC2"/>
+      <text x="714" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">Cyan</text>
+      <text x="714" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#367373 · #266161</text>
+    </g>
+    <g>
+      <rect x="829" y="318" width="104" height="42" rx="6" fill="#575049" stroke="#D6CEC2"/>
+      <rect x="829" y="366" width="104" height="42" rx="6" fill="#2E2A26" stroke="#D6CEC2"/>
+      <text x="829" y="427" fill="#2E2A26" font-size="12.5" font-weight="600">White</text>
+      <text x="829" y="444" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#575049 · #2E2A26</text>
+    </g>
+  </g>
+</svg>

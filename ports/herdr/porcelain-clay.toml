@@ -1,0 +1,25 @@
+# Porcelain & Clay — Herdr terminal & Navigator theme
+# Generated from palette.json — paste into ~/.config/herdr/config.toml
+# and run: herdr server reload-config
+
+[theme]
+name = "rose-pine-dawn"
+auto_switch = false
+
+[theme.custom]
+accent = "#9E5A3C"
+panel_bg = "#FAFAF7"
+surface_dim = "#F2EFE9"
+surface0 = "#E5DFD5"
+surface1 = "#E8DFD3"
+overlay0 = "#B59B80"
+overlay1 = "#7A7066"
+text = "#2E2A26"
+subtext0 = "#575049"
+red = "#B84A39"
+green = "#4E7A5B"
+yellow = "#946728"
+blue = "#3B668C"
+teal = "#367373"
+mauve = "#8C5675"
+peach = "#9E5A3C"

@@ -1,0 +1,32 @@
+{
+  "name": "Porcelain & Clay",
+  "mode": "light",
+  "background": "#FAFAF7",
+  "foreground": "#2E2A26",
+  "selection": "#E8DFD3",
+  "cursor": "#9E5A3C",
+  "ansi": [
+    "#2E2A26",
+    "#B84A39",
+    "#4E7A5B",
+    "#946728",
+    "#3B668C",
+    "#8C5675",
+    "#367373",
+    "#575049",
+    "#7A7066",
+    "#A13828",
+    "#3B6B49",
+    "#805519",
+    "#2A547A",
+    "#7A3F61",
+    "#266161",
+    "#2E2A26"
+  ],
+  "colors": {
+    "accent": "#9E5A3C",
+    "accent_foreground": "#FAFAF7",
+    "solid": "#9E5A3C",
+    "solid_foreground": "#FAFAF7"
+  }
+}

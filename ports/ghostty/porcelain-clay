@@ -1,0 +1,25 @@
+# Porcelain & Clay — Ghostty theme
+# Generated from palette.json — do not edit by hand.
+background = #FAFAF7
+foreground = #2E2A26
+cursor-color = #9E5A3C
+cursor-text = #FAFAF7
+selection-background = #E8DFD3
+selection-foreground = #2E2A26
+
+palette = 0=#2E2A26
+palette = 1=#B84A39
+palette = 2=#4E7A5B
+palette = 3=#946728
+palette = 4=#3B668C
+palette = 5=#8C5675
+palette = 6=#367373
+palette = 7=#575049
+palette = 8=#7A7066
+palette = 9=#A13828
+palette = 10=#3B6B49
+palette = 11=#805519
+palette = 12=#2A547A
+palette = 13=#7A3F61
+palette = 14=#266161
+palette = 15=#2E2A26

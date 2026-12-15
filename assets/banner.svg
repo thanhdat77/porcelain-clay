@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220">
+  <rect width="960" height="220" rx="16" fill="#FAFAF7" stroke="#E5DFD5" stroke-width="2"/>
+  <rect x="24" y="24" width="912" height="172" rx="12" fill="#F2EFE9" stroke="#E5DFD5"/>
+  <!-- Minimalist ceramic vessel & glaze rings -->
+  <g transform="translate(88, 110)">
+    <circle cx="0" cy="0" r="46" fill="#FAFAF7" stroke="#B59B80" stroke-width="1.5"/>
+    <path d="M -22 14 C -24 -6, -14 -24, 0 -24 C 14 -24, 24 -6, 22 14 C 20 22, -20 22, -22 14 Z" fill="#9E5A3C"/>
+    <ellipse cx="0" cy="-24" rx="11" ry="3.5" fill="#E5DFD5" stroke="#9E5A3C" stroke-width="1.5"/>
+    <path d="M -18 4 Q 0 12 18 4" fill="none" stroke="#FAFAF7" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="24" cy="-20" r="7" fill="#546E7A"/>
+  </g>
+  <!-- Title & Tagline -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+    <text x="166" y="96" fill="#2E2A26" font-size="34" font-weight="700" letter-spacing="-0.5">Porcelain &amp; Clay</text>
+    <text x="168" y="128" fill="#575049" font-size="16">Warm porcelain surfaces, terracotta anchors, and smoky ceramic glazes for calm daytime coding.</text>
+    <!-- Accent pills -->
+    <g transform="translate(168, 146)">
+      <rect x="0" y="0" width="24" height="12" rx="6" fill="#9E5A3C"/>
+      <rect x="32" y="0" width="24" height="12" rx="6" fill="#B59B80"/>
+      <rect x="64" y="0" width="24" height="12" rx="6" fill="#546E7A"/>
+      <rect x="96" y="0" width="24" height="12" rx="6" fill="#3B668C"/>
+      <rect x="128" y="0" width="24" height="12" rx="6" fill="#4E7A5B"/>
+      <rect x="160" y="0" width="24" height="12" rx="6" fill="#946728"/>
+      <rect x="192" y="0" width="24" height="12" rx="6" fill="#8C5675"/>
+      <rect x="224" y="0" width="24" height="12" rx="6" fill="#367373"/>
+    </g>
+  </g>
+</svg>

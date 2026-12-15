@@ -1,0 +1,46 @@
+# Porcelain & Clay — Alacritty theme
+# Generated from palette.json — do not edit by hand.
+
+[colors.primary]
+background = "#FAFAF7"
+foreground = "#2E2A26"
+
+[colors.cursor]
+text = "#FAFAF7"
+cursor = "#9E5A3C"
+
+[colors.vi_mode_cursor]
+text = "#FAFAF7"
+cursor = "#9E5A3C"
+
+[colors.selection]
+text = "#2E2A26"
+background = "#E8DFD3"
+
+[colors.search.matches]
+foreground = "#FAFAF7"
+background = "#946728"
+
+[colors.search.focused_match]
+foreground = "#FAFAF7"
+background = "#9E5A3C"
+
+[colors.normal]
+black = "#2E2A26"
+red = "#B84A39"
+green = "#4E7A5B"
+yellow = "#946728"
+blue = "#3B668C"
+magenta = "#8C5675"
+cyan = "#367373"
+white = "#575049"
+
+[colors.bright]
+black = "#7A7066"
+red = "#A13828"
+green = "#3B6B49"
+yellow = "#805519"
+blue = "#2A547A"
+magenta = "#7A3F61"
+cyan = "#266161"
+white = "#2E2A26"
