@@ -6,33 +6,33 @@
 <text x="834" y="118" fill="#7A7066" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve" textLength="151.80" lengthAdjust="spacingAndGlyphs">syntax / selection</text>
 <rect x="54" y="325" width="510" height="25" rx="3" fill="#E8DFD3"/>
 <text x="58" y="161" fill="#7A7066" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="481.32" lengthAdjust="spacingAndGlyphs">  -- Warm surfaces. Crisp ink. Ceramic accents.</text>
-<text x="58" y="190" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="81.93" lengthAdjust="spacingAndGlyphs">  local </text>
+<text x="58" y="190" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="81.93" lengthAdjust="spacingAndGlyphs">  local </text>
 <text x="139.92000000000002" y="190" fill="#546E7A" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="61.44" lengthAdjust="spacingAndGlyphs">Vessel</text>
 <text x="201.36" y="190" fill="#575049" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="51.20" lengthAdjust="spacingAndGlyphs"> = {}</text>
-<text x="58" y="219" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="112.65" lengthAdjust="spacingAndGlyphs">  function </text>
+<text x="58" y="219" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="112.65" lengthAdjust="spacingAndGlyphs">  function </text>
 <text x="170.64" y="219" fill="#546E7A" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="61.44" lengthAdjust="spacingAndGlyphs">Vessel</text>
 <text x="232.07999999999998" y="219" fill="#575049" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="10.24" lengthAdjust="spacingAndGlyphs">.</text>
-<text x="242.32" y="219" fill="#286D9F" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="40.96" lengthAdjust="spacingAndGlyphs">fire</text>
+<text x="242.32" y="219" fill="#946956" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="40.96" lengthAdjust="spacingAndGlyphs">fire</text>
 <text x="283.28" y="219" fill="#805519" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="194.58" lengthAdjust="spacingAndGlyphs">(name, temperature)</text>
-<text x="58" y="248" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="102.41" lengthAdjust="spacingAndGlyphs">    local </text>
+<text x="58" y="248" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="102.41" lengthAdjust="spacingAndGlyphs">    local </text>
 <text x="160.4" y="248" fill="#2E2A26" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="51.20" lengthAdjust="spacingAndGlyphs">glaze</text>
 <text x="211.60000000000002" y="248" fill="#575049" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="30.72" lengthAdjust="spacingAndGlyphs"> = </text>
-<text x="242.32000000000002" y="248" fill="#347C55" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="153.61" lengthAdjust="spacingAndGlyphs">&quot;smoky celadon&quot;</text>
-<text x="58" y="277" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="71.69" lengthAdjust="spacingAndGlyphs">    if </text>
+<text x="242.32000000000002" y="248" fill="#287F52" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="153.61" lengthAdjust="spacingAndGlyphs">&quot;smoky celadon&quot;</text>
+<text x="58" y="277" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="71.69" lengthAdjust="spacingAndGlyphs">    if </text>
 <text x="129.68" y="277" fill="#2E2A26" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="112.65" lengthAdjust="spacingAndGlyphs">temperature</text>
 <text x="242.32" y="277" fill="#575049" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="30.72" lengthAdjust="spacingAndGlyphs"> &gt; </text>
-<text x="273.03999999999996" y="277" fill="#903B70" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="40.96" lengthAdjust="spacingAndGlyphs">1320</text>
-<text x="313.99999999999994" y="277" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="51.20" lengthAdjust="spacingAndGlyphs"> then</text>
-<text x="58" y="306" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="133.13" lengthAdjust="spacingAndGlyphs">      return </text>
-<text x="191.12" y="306" fill="#903B70" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="30.72" lengthAdjust="spacingAndGlyphs">nil</text>
+<text x="273.03999999999996" y="277" fill="#A03071" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="40.96" lengthAdjust="spacingAndGlyphs">1320</text>
+<text x="313.99999999999994" y="277" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="51.20" lengthAdjust="spacingAndGlyphs"> then</text>
+<text x="58" y="306" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="133.13" lengthAdjust="spacingAndGlyphs">      return </text>
+<text x="191.12" y="306" fill="#A03071" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="30.72" lengthAdjust="spacingAndGlyphs">nil</text>
 <text x="221.84" y="306" fill="#575049" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="20.48" lengthAdjust="spacingAndGlyphs">, </text>
-<text x="242.32" y="306" fill="#347C55" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="143.37" lengthAdjust="spacingAndGlyphs">&quot;kiln too hot&quot;</text>
-<text x="58" y="335" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="71.69" lengthAdjust="spacingAndGlyphs">    end</text>
-<text x="58" y="364" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="112.65" lengthAdjust="spacingAndGlyphs">    return </text>
+<text x="242.32" y="306" fill="#287F52" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="143.37" lengthAdjust="spacingAndGlyphs">&quot;kiln too hot&quot;</text>
+<text x="58" y="335" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="71.69" lengthAdjust="spacingAndGlyphs">    end</text>
+<text x="58" y="364" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="112.65" lengthAdjust="spacingAndGlyphs">    return </text>
 <text x="170.64" y="364" fill="#2E2A26" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="40.96" lengthAdjust="spacingAndGlyphs">name</text>
 <text x="211.6" y="364" fill="#575049" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="20.48" lengthAdjust="spacingAndGlyphs">, </text>
 <text x="232.07999999999998" y="364" fill="#2E2A26" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="51.20" lengthAdjust="spacingAndGlyphs">glaze</text>
-<text x="58" y="393" fill="#3B668C" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="51.20" lengthAdjust="spacingAndGlyphs">  end</text>
+<text x="58" y="393" fill="#256B9D" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="17" xml:space="preserve" textLength="51.20" lengthAdjust="spacingAndGlyphs">  end</text>
 <rect x="32" y="443" width="1056" height="30" rx="0" fill="#F2EFE9"/>
 <rect x="32" y="443" width="112" height="30" rx="0" fill="#9E5A3C"/>
 <text x="45" y="464" fill="#FAFAF7" font-family="CommitMono, DejaVu Sans Mono, monospace" font-size="15" xml:space="preserve" textLength="72.29" lengthAdjust="spacingAndGlyphs"> NORMAL </text>

@@ -41,8 +41,8 @@ def render_palette_svg(p: dict) -> str:
     ansi_order = ["black", "red", "green", "yellow", "blue", "magenta", "cyan", "white"]
 
     lines = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468">',
-        f'  <rect width="960" height="468" rx="14" fill="{ui["base"]["hex"]}" stroke="{ui["overlay"]["hex"]}" stroke-width="2"/>',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610">',
+        f'  <rect width="960" height="610" rx="14" fill="{ui["base"]["hex"]}" stroke="{ui["overlay"]["hex"]}" stroke-width="2"/>',
         '  <g font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">',
         f'    <text x="24" y="34" fill="{ui["text"]["hex"]}" font-size="15" font-weight="700">UI &amp; Semantic Roles</text>',
     ]
@@ -62,8 +62,17 @@ def render_palette_svg(p: dict) -> str:
             ]
         )
 
+    lines.append(f'    <text x="24" y="302" fill="{ui["text"]["hex"]}" font-size="15" font-weight="700">Code / semantic roles</text>')
+    for idx, key in enumerate(("keyword", "function", "string", "constant", "attribute", "builtin")):
+        x = 24 + idx * 153
+        color = p["semantic"][key]
+        lines.extend([
+            f'    <rect x="{x}" y="318" width="140" height="42" rx="6" fill="{color}"/>',
+            f'    <text x="{x}" y="379" fill="{ui["text"]["hex"]}" font-size="12">{key}</text>',
+            f'    <text x="{x}" y="396" fill="{ui["muted"]["hex"]}" font-size="11" font-family="ui-monospace, monospace">{color}</text>',
+        ])
     lines.append(
-        f'    <text x="24" y="302" fill="{ui["text"]["hex"]}" font-size="15" font-weight="700">Terminal ANSI 0–15 (Normal / Light-Safe Bright)</text>'
+        f'    <text x="24" y="430" fill="{ui["text"]["hex"]}" font-size="15" font-weight="700">Terminal ANSI 0–15 (normal / bright)</text>'
     )
 
     for idx, key in enumerate(ansi_order):
@@ -74,10 +83,11 @@ def render_palette_svg(p: dict) -> str:
         lines.extend(
             [
                 "    <g>",
-                f'      <rect x="{x}" y="318" width="104" height="42" rx="6" fill="{n_hex}" stroke="#D6CEC2"/>',
-                f'      <rect x="{x}" y="366" width="104" height="42" rx="6" fill="{b_hex}" stroke="#D6CEC2"/>',
-                f'      <text x="{x}" y="427" fill="{ui["text"]["hex"]}" font-size="12.5" font-weight="600">{title}</text>',
-                f'      <text x="{x}" y="444" fill="{ui["muted"]["hex"]}" font-size="11" font-family="ui-monospace, monospace">{n_hex} · {b_hex}</text>',
+                f'      <rect x="{x}" y="446" width="104" height="42" rx="6" fill="{n_hex}" stroke="#D6CEC2"/>',
+                f'      <rect x="{x}" y="494" width="104" height="42" rx="6" fill="{b_hex}" stroke="#D6CEC2"/>',
+                f'      <text x="{x}" y="555" fill="{ui["text"]["hex"]}" font-size="12.5" font-weight="600">{title}</text>',
+                f'      <text x="{x}" y="572" fill="{ui["muted"]["hex"]}" font-size="10" font-family="ui-monospace, monospace">{n_hex}</text>',
+                f'      <text x="{x}" y="587" fill="{ui["muted"]["hex"]}" font-size="10" font-family="ui-monospace, monospace">{b_hex}</text>',
                 "    </g>",
             ]
         )
@@ -241,16 +251,16 @@ def render_herdr_toml(p: dict) -> str:
             f'surface0 = "{ui["overlay"]["hex"]}"',
             f'surface1 = "{ui["selection"]["hex"]}"',
             f'overlay0 = "{ui["mark"]["hex"]}"',
-            f'overlay1 = "{ui["mark"]["hex"]}"',
+            f'overlay1 = "{ui["muted"]["hex"]}"',
             f'text = "{ui["text"]["hex"]}"',
-            f'subtext0 = "{ui["mark"]["hex"]}"',
+            f'subtext0 = "{ui["subtext"]["hex"]}"',
             f'red = "{normal["red"]["hex"]}"',
             f'green = "{normal["green"]["hex"]}"',
             f'yellow = "{normal["yellow"]["hex"]}"',
             f'blue = "{normal["blue"]["hex"]}"',
             f'teal = "{normal["cyan"]["hex"]}"',
             f'mauve = "{normal["magenta"]["hex"]}"',
-            f'peach = "{normal["blue"]["hex"]}"',
+            f'peach = "{ui["accent"]["hex"]}"',
             "",
         ]
     )

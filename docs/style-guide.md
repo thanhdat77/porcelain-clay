@@ -34,15 +34,16 @@ Inspired by [Catppuccin's Style Guide](https://github.com/catppuccin/catppuccin/
 
 | Syntax / LSP Role | Token | Hex | Rationale |
 | --- | --- | --- | --- |
-| Keywords, control flow (`if`, `return`, `fn`, `match`) | `semantic.keyword` | `#3B668C` | Ceramic cobalt anchors frequent syntax against the warm porcelain canvas |
-| Functions & methods | `semantic.function` / `method` | `#286D9F` / `#185B88` | Brighter cobalt brushwork on porcelain |
+| Keywords, control flow (`if`, `return`, `fn`, `match`) | `semantic.keyword` | `#256B9D` | Ceramic cobalt anchors frequent syntax against the warm porcelain canvas |
+| Functions & methods | `semantic.function` / `method` | `#946956` | Nude clay distinguishes calls from blue keywords |
 | Types, traits, interfaces, classes | `ui.mark` | `#546E7A` | Smoky blue-slate distinguishes structural types from callable functions |
-| Built-ins, modules, namespaces, macros | `semantic.builtin` | `#247D80` | Teal glaze |
-| Strings & character literals | `semantic.string` | `#347C55` | Fresh celadon leaf |
+| Built-ins, modules, namespaces, macros | `semantic.builtin` | `#187F83` | Teal glaze |
+| Strings & character literals | `semantic.string` | `#287F52` | Fresh celadon leaf |
 | Escape sequences & regex | `ansi.bright.cyan` | `#266161` | High-contrast teal inside string spans |
-| Numbers, booleans, constants, enums | `semantic.constant` | `#903B70` | Plum literals stay distinct from cobalt control flow without repeating the terracotta UI accent |
-| Parameters & attributes/annotations | `ansi.bright.yellow` | `#805519` | Fired ochre stands apart from local variables (`#2E2A26`) |
-| Properties & fields | `ui.subtext` | `#575049` | Subtle distinction from standalone identifiers without rainbow noise |
+| Numbers, booleans, constants, enums | `semantic.constant` | `#A03071` | Plum literals stay distinct from cobalt control flow without repeating the terracotta UI accent |
+| Parameters | `semantic.parameter` | `#805519` | Fired ochre distinguishes parameters from local variables |
+| Attributes / annotations | `semantic.attribute` | `#925174` | Berry glaze separates attributes from nude clay calls |
+| Properties & fields | `semantic.property` | `#946956` | Nude clay highlights member access such as `user.name` |
 | Operators & punctuation | `ui.subtext` | `#575049` | Keeps structural syntax quieter than identifiers |
 | Comments & doc comments | `ui.muted` | `#7A7066` | Readable (`4.63:1`) without competing with active code (`13.6:1`) |
 

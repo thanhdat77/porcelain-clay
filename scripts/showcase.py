@@ -73,7 +73,7 @@ def render(p):
 def render_nested(p):
     ui = {k: v['hex'] for k, v in p['ui'].items()}
     sem = p['semantic']
-    rainbow = [sem['function'], sem['keyword'], sem['string'], sem['number'], ui['mark'], sem['method']]
+    rainbow = [sem['keyword'], sem['builtin'], sem['string'], sem['number'], ui['mark'], sem['method']]
     lines = [
         'const kiln = {',
         '  schedule: {',
@@ -168,26 +168,26 @@ CODE_EXAMPLES = {
         [('  { name: ', 'text'), ('"celadon"', 'string'), (', fired: ', 'operator'), ('true', 'constant'), (' },', 'operator')],
         [('  { name: ', 'text'), ('"cobalt"', 'string'), (', fired: ', 'operator'), ('false', 'constant'), (' },', 'operator')],
         [('];', 'operator')],
-        [('const ', 'keyword'), ('ready = glazes.', 'text'), ('filter', 'function'), ('((glaze) => glaze.fired);', 'text')],
-        [('console.', 'builtin'), ('log', 'function'), ('(', 'operator'), ('"Ready:"', 'string'), (', ready.length);', 'text')],
+        [('const ', 'keyword'), ('ready = glazes.', 'text'), ('filter', 'method'), ('((glaze) => glaze.', 'text'), ('fired', 'property'), (');', 'text')],
+        [('console.', 'builtin'), ('log', 'method'), ('(', 'operator'), ('"Ready:"', 'string'), (', ready.', 'text'), ('length', 'property'), (');', 'text')],
     ],
     'rust': [
         [('/// A fired ceramic vessel.', 'comment')],
-        [('#[derive(Debug)]', 'parameter')],
+        [('#[derive(Debug)]', 'attribute')],
         [('struct ', 'keyword'), ('Vessel', 'type'), (' {', 'operator')],
         [('    name: ', 'text'), ('String', 'type'), (',', 'operator')],
         [('    temperature: ', 'text'), ('u16', 'type'), (',', 'operator')],
         [('}', 'operator')],
         [('fn ', 'keyword'), ('fire', 'function'), ('(vessel: &', 'text'), ('Vessel', 'type'), (') -> ', 'operator'), ('bool', 'type'), (' {', 'operator')],
-        [('    vessel.temperature >= ', 'text'), ('1200', 'number')],
+        [('    vessel.', 'text'), ('temperature', 'property'), (' >= ', 'text'), ('1200', 'number')],
         [('}', 'operator')],
         [('', 'text')],
         [('fn ', 'keyword'), ('inspect', 'function'), ('(vessel: &', 'text'), ('Vessel', 'type'), (') -> &', 'operator'), ('str', 'type'), (' {', 'operator')],
-        [('    let ', 'keyword'), ('name = &vessel.name;', 'text')],
+        [('    let ', 'keyword'), ('name = &vessel.', 'text'), ('name', 'property'), (';', 'text')],
         [('    if ', 'keyword'), ('fire', 'function'), ('(vessel) {', 'text')],
         [('        println!', 'builtin'), ('(', 'operator'), ('"ready: {}"', 'string'), (', name);', 'text')],
         [('    }', 'operator')],
-        [('    name.', 'text'), ('as_str', 'function'), ('()', 'operator')],
+        [('    name.', 'text'), ('as_str', 'method'), ('()', 'operator')],
         [('}', 'operator')],
     ],
 }
