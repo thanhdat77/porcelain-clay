@@ -74,7 +74,6 @@ def render_nested(p):
     ui = {k: v['hex'] for k, v in p['ui'].items()}
     sem = p['semantic']
     rainbow = [sem['function'], sem['keyword'], sem['string'], sem['number'], ui['mark'], sem['method']]
-    # Identical source in both panels: only bracket colors change.
     lines = [
         'const kiln = {',
         '  schedule: {',
@@ -98,37 +97,34 @@ def render_nested(p):
     def text(x, y, value, color, size=16):
         parts.append(f'<text x="{x}" y="{y}" fill="{color}" font-family="DejaVu Sans Mono, monospace" font-size="{size}" xml:space="preserve">{escape(value)}</text>')
 
-    text(28, 40, 'NESTED BRACKETS / SAME CODE, TWO TREATMENTS', ui['accent'], 21)
-    text(28, 70, 'Illustrations, not screenshots. Rainbow is a proposal, not an enabled integration.', ui['muted'], 15)
-    for panel in range(2):
-        left = 28 + panel * 634
-        text(left, 116, 'CURRENT / single-color punctuation' if panel == 0 else 'PROPOSED / rainbow by nesting depth', ui['accent'], 17)
-        stack = []
-        for row, line in enumerate(lines):
-            quote = False
-            for col, char in enumerate(line):
-                color = ui['text']
-                if line.startswith('//'):
-                    color = sem['comment']
-                elif char == '"':
-                    quote = not quote
-                    color = sem['string']
-                elif quote:
-                    color = sem['string']
-                elif char in '{[(':
-                    color = rainbow[len(stack) % len(rainbow)] if panel else sem['operator']
-                    stack.append(char)
-                elif char in '}])':
-                    assert stack and stack.pop() == {'}': '{', ']': '[', ')': '('}[char]
-                    color = rainbow[len(stack) % len(rainbow)] if panel else sem['operator']
-                elif char in ':,;.':
-                    color = sem['operator']
-                elif char.isdigit():
-                    color = sem['number']
-                if char != ' ':
-                    text(left + col * 9.65, 158 + row * 28, char, color)
-            assert not quote
-        assert not stack
+    text(60, 48, 'RAINBOW BRACKETS', ui['accent'], 26)
+    text(60, 80, 'A palette proposal · not enabled in the current theme', ui['muted'], 16)
+    stack = []
+    for row, line in enumerate(lines):
+        quote = False
+        for col, char in enumerate(line):
+            color = ui['text']
+            if line.startswith('//'):
+                color = sem['comment']
+            elif char == '"':
+                quote = not quote
+                color = sem['string']
+            elif quote:
+                color = sem['string']
+            elif char in '{[(':
+                color = rainbow[len(stack) % len(rainbow)]
+                stack.append(char)
+            elif char in '}])':
+                assert stack and stack.pop() == {'}': '{', ']': '[', ')': '('}[char]
+                color = rainbow[len(stack) % len(rainbow)]
+            elif char in ':,;.':
+                color = sem['operator']
+            elif char.isdigit():
+                color = sem['number']
+            if char != ' ':
+                text(90 + col * 13.25, 140 + row * 29, char, color, 22)
+        assert not quote
+    assert not stack
     for i, color in enumerate(rainbow):
         x = 28 + i * 207
         parts.append(f'<rect x="{x}" y="630" width="185" height="8" rx="4" fill="{color}"/>')
