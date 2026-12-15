@@ -181,6 +181,14 @@ CODE_EXAMPLES = {
         [('fn ', 'keyword'), ('fire', 'function'), ('(vessel: &', 'text'), ('Vessel', 'type'), (') -> ', 'operator'), ('bool', 'type'), (' {', 'operator')],
         [('    vessel.temperature >= ', 'text'), ('1200', 'number')],
         [('}', 'operator')],
+        [('', 'text')],
+        [('fn ', 'keyword'), ('inspect', 'function'), ('(vessel: &', 'text'), ('Vessel', 'type'), (') -> &', 'operator'), ('str', 'type'), (' {', 'operator')],
+        [('    let ', 'keyword'), ('name = &vessel.name;', 'text')],
+        [('    if ', 'keyword'), ('fire', 'function'), ('(vessel) {', 'text')],
+        [('        println!', 'builtin'), ('(', 'operator'), ('"ready: {}"', 'string'), (', name);', 'text')],
+        [('    }', 'operator')],
+        [('    name.', 'text'), ('as_str', 'function'), ('()', 'operator')],
+        [('}', 'operator')],
     ],
 }
 

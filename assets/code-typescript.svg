@@ -6,7 +6,7 @@
 <tspan fill="#7A7066">// A small palette for the studio</tspan>
 </text>
 <text x="44" y="135" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#266161">type </tspan>
+<tspan fill="#146D70">type </tspan>
 <tspan fill="#546E7A">Glaze</tspan>
 <tspan fill="#2E2A26"> = { name: </tspan>
 <tspan fill="#546E7A">string</tspan>
@@ -15,39 +15,39 @@
 <tspan fill="#575049"> };</tspan>
 </text>
 <text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#266161">const </tspan>
+<tspan fill="#146D70">const </tspan>
 <tspan fill="#2E2A26">glazes: </tspan>
 <tspan fill="#546E7A">Glaze</tspan>
 <tspan fill="#575049">[] = [</tspan>
 </text>
 <text x="44" y="195" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">  { name: </tspan>
-<tspan fill="#4E7A5B">&quot;celadon&quot;</tspan>
+<tspan fill="#347C55">&quot;celadon&quot;</tspan>
 <tspan fill="#575049">, fired: </tspan>
-<tspan fill="#7A3F61">true</tspan>
+<tspan fill="#903B70">true</tspan>
 <tspan fill="#575049"> },</tspan>
 </text>
 <text x="44" y="225" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">  { name: </tspan>
-<tspan fill="#4E7A5B">&quot;cobalt&quot;</tspan>
+<tspan fill="#347C55">&quot;cobalt&quot;</tspan>
 <tspan fill="#575049">, fired: </tspan>
-<tspan fill="#7A3F61">false</tspan>
+<tspan fill="#903B70">false</tspan>
 <tspan fill="#575049"> },</tspan>
 </text>
 <text x="44" y="255" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#575049">];</tspan>
 </text>
 <text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#266161">const </tspan>
+<tspan fill="#146D70">const </tspan>
 <tspan fill="#2E2A26">ready = glazes.</tspan>
-<tspan fill="#3B668C">filter</tspan>
+<tspan fill="#286D9F">filter</tspan>
 <tspan fill="#2E2A26">((glaze) =&gt; glaze.fired);</tspan>
 </text>
 <text x="44" y="315" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#367373">console.</tspan>
-<tspan fill="#3B668C">log</tspan>
+<tspan fill="#247D80">console.</tspan>
+<tspan fill="#286D9F">log</tspan>
 <tspan fill="#575049">(</tspan>
-<tspan fill="#4E7A5B">&quot;Ready:&quot;</tspan>
+<tspan fill="#347C55">&quot;Ready:&quot;</tspan>
 <tspan fill="#2E2A26">, ready.length);</tspan>
 </text>
 </svg>

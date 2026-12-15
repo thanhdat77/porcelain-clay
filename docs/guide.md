@@ -98,13 +98,13 @@ The illustration above shows these roles in context. GitHub's own fenced-code hi
 
 | Example | Role | Color |
 | --- | --- | --- |
-| `if`, `return`, `function` | Keywords | Deep Teal · `#266161` |
-| `fire()` | Functions | Cobalt Glaze · `#3B668C` |
+| `if`, `return`, `function` | Keywords | Fresh Teal · `#146D70` |
+| `fire()` | Functions | Cobalt Glaze · `#286D9F` |
 | `Vessel` | Types | Smoky Glaze · `#546E7A` |
-| `"smoky celadon"` | Strings | Celadon Leaf · `#4E7A5B` |
-| `1280`, `true` | Numbers and constants | Deep Plum · `#7A3F61` |
+| `"smoky celadon"` | Strings | Celadon Leaf · `#347C55` |
+| `1280`, `true` | Numbers and constants | Deep Plum · `#903B70` |
 | Function arguments | Parameters | Fired Ochre · `#805519` |
-| Modules and built-ins | Built-in roles | Teal Glaze · `#367373` |
+| Modules and built-ins | Built-in roles | Teal Glaze · `#247D80` |
 | `-- a quiet note` | Comments | Warm Stone · `#7A7066` |
 | Error / removed | Diagnostics and git | Cinnabar Clay · `#B84A39` |
 | Warning / changed | Diagnostics and git | Raw Ochre · `#946728` |
