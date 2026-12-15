@@ -6,16 +6,16 @@
 <tspan fill="#7A7066"># A quiet morning at the kiln</tspan>
 </text>
 <text x="44" y="135" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">from </tspan>
+<tspan fill="#3B668C">from </tspan>
 <tspan fill="#247D80">dataclasses </tspan>
-<tspan fill="#146D70">import </tspan>
+<tspan fill="#3B668C">import </tspan>
 <tspan fill="#546E7A">dataclass</tspan>
 </text>
 <text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#805519">@dataclass</tspan>
 </text>
 <text x="44" y="195" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">class </tspan>
+<tspan fill="#3B668C">class </tspan>
 <tspan fill="#546E7A">Vessel</tspan>
 <tspan fill="#575049">:</tspan>
 </text>
@@ -30,14 +30,14 @@
 <tspan fill="#903B70">1280</tspan>
 </text>
 <text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">    def </tspan>
+<tspan fill="#3B668C">    def </tspan>
 <tspan fill="#286D9F">ready</tspan>
 <tspan fill="#575049">(self) -&gt; </tspan>
 <tspan fill="#546E7A">bool</tspan>
 <tspan fill="#575049">:</tspan>
 </text>
 <text x="44" y="315" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">        return </tspan>
+<tspan fill="#3B668C">        return </tspan>
 <tspan fill="#2E2A26">self.temperature &gt;= </tspan>
 <tspan fill="#903B70">1200</tspan>
 </text>

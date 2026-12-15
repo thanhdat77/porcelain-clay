@@ -6,7 +6,7 @@
 <tspan fill="#7A7066">// A small palette for the studio</tspan>
 </text>
 <text x="44" y="135" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">type </tspan>
+<tspan fill="#3B668C">type </tspan>
 <tspan fill="#546E7A">Glaze</tspan>
 <tspan fill="#2E2A26"> = { name: </tspan>
 <tspan fill="#546E7A">string</tspan>
@@ -15,7 +15,7 @@
 <tspan fill="#575049"> };</tspan>
 </text>
 <text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">const </tspan>
+<tspan fill="#3B668C">const </tspan>
 <tspan fill="#2E2A26">glazes: </tspan>
 <tspan fill="#546E7A">Glaze</tspan>
 <tspan fill="#575049">[] = [</tspan>
@@ -38,7 +38,7 @@
 <tspan fill="#575049">];</tspan>
 </text>
 <text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">const </tspan>
+<tspan fill="#3B668C">const </tspan>
 <tspan fill="#2E2A26">ready = glazes.</tspan>
 <tspan fill="#286D9F">filter</tspan>
 <tspan fill="#2E2A26">((glaze) =&gt; glaze.fired);</tspan>

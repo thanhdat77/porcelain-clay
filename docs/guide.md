@@ -12,7 +12,7 @@
 
 **Warm porcelain. Fired terracotta. Smoky ceramic glazes.**
 
-A light color scheme for code, terminals, and the desktop. **Warm canvas, cool code:** porcelain surfaces and terracotta UI focus balanced by teal keywords, cobalt functions, smoky-blue types, celadon strings, and plum literals.
+A light color scheme for code, terminals, and the desktop. **Warm canvas, cool code:** porcelain surfaces and terracotta UI focus balanced by ceramic-blue keywords, brighter cobalt functions, smoky-blue types, celadon strings, and plum literals.
 
 **One light palette. No dark variant yet.** Start with the preview below before installing anything.
 
@@ -34,7 +34,7 @@ Porcelain & Clay balances warm ceramic surfaces with cooler colors in the conten
 
 ![Nested code showing proposed six-color rainbow brackets](../assets/nested-brackets.svg)
 
-This illustration shows six nesting levels, using Cobalt, Teal, Celadon, Plum, Smoky Glaze and Deep Cobalt. Matching pairs share a color; brackets inside strings stay string-colored. Rainbow brackets are **not enabled** by the theme and need a separate integration.
+This illustration shows six nesting levels, using bright Cobalt, ceramic blue, Celadon, Plum, Smoky Glaze and Deep Cobalt. Matching pairs share a color; brackets inside strings stay string-colored. Rainbow brackets are **not enabled** by the theme and need a separate integration.
 
 ### What is shown here?
 
@@ -98,7 +98,7 @@ The illustration above shows these roles in context. GitHub's own fenced-code hi
 
 | Example | Role | Color |
 | --- | --- | --- |
-| `if`, `return`, `function` | Keywords | Fresh Teal · `#146D70` |
+| `if`, `return`, `function` | Keywords | Ceramic Cobalt · `#3B668C` |
 | `fire()` | Functions | Cobalt Glaze · `#286D9F` |
 | `Vessel` | Types | Smoky Glaze · `#546E7A` |
 | `"smoky celadon"` | Strings | Celadon Leaf · `#347C55` |

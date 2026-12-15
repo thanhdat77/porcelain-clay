@@ -21,7 +21,7 @@
 <text x="196.0" y="169" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">l</text>
 <text x="209.25" y="169" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">e</text>
 <text x="222.5" y="169" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">:</text>
-<text x="249.0" y="169" fill="#146D70" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
+<text x="249.0" y="169" fill="#3B668C" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
 <text x="143.0" y="198" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">s</text>
 <text x="156.25" y="198" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">t</text>
 <text x="169.5" y="198" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">a</text>
@@ -146,7 +146,7 @@
 <text x="182.75" y="459" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
 <text x="143.0" y="488" fill="#347C55" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">]</text>
 <text x="156.25" y="488" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
-<text x="116.5" y="517" fill="#146D70" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
+<text x="116.5" y="517" fill="#3B668C" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
 <text x="129.75" y="517" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
 <text x="90.0" y="546" fill="#286D9F" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
 <text x="103.25" y="546" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">;</text>
@@ -196,8 +196,8 @@
 <text x="765.75" y="575" fill="#7A7066" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">.</text>
 <rect x="28" y="630" width="185" height="8" rx="4" fill="#286D9F"/>
 <text x="28" y="664" fill="#286D9F" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 1 #286D9F</text>
-<rect x="235" y="630" width="185" height="8" rx="4" fill="#146D70"/>
-<text x="235" y="664" fill="#146D70" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 2 #146D70</text>
+<rect x="235" y="630" width="185" height="8" rx="4" fill="#3B668C"/>
+<text x="235" y="664" fill="#3B668C" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 2 #3B668C</text>
 <rect x="442" y="630" width="185" height="8" rx="4" fill="#347C55"/>
 <text x="442" y="664" fill="#347C55" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 3 #347C55</text>
 <rect x="649" y="630" width="185" height="8" rx="4" fill="#903B70"/>

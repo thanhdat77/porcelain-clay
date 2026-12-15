@@ -34,13 +34,13 @@ Inspired by [Catppuccin's Style Guide](https://github.com/catppuccin/catppuccin/
 
 | Syntax / LSP Role | Token | Hex | Rationale |
 | --- | --- | --- | --- |
-| Keywords, control flow (`if`, `return`, `fn`, `match`) | `semantic.keyword` | `#146D70` | Fresh teal balances the warm porcelain canvas |
+| Keywords, control flow (`if`, `return`, `fn`, `match`) | `semantic.keyword` | `#3B668C` | Ceramic cobalt anchors frequent syntax against the warm porcelain canvas |
 | Functions & methods | `semantic.function` / `method` | `#286D9F` / `#185B88` | Brighter cobalt brushwork on porcelain |
 | Types, traits, interfaces, classes | `ui.mark` | `#546E7A` | Smoky blue-slate distinguishes structural types from callable functions |
 | Built-ins, modules, namespaces, macros | `semantic.builtin` | `#247D80` | Teal glaze |
 | Strings & character literals | `semantic.string` | `#347C55` | Fresh celadon leaf |
 | Escape sequences & regex | `ansi.bright.cyan` | `#266161` | High-contrast teal inside string spans |
-| Numbers, booleans, constants, enums | `semantic.constant` | `#903B70` | Plum literals stay distinct from teal control flow without repeating the terracotta UI accent |
+| Numbers, booleans, constants, enums | `semantic.constant` | `#903B70` | Plum literals stay distinct from cobalt control flow without repeating the terracotta UI accent |
 | Parameters & attributes/annotations | `ansi.bright.yellow` | `#805519` | Fired ochre stands apart from local variables (`#2E2A26`) |
 | Properties & fields | `ui.subtext` | `#575049` | Subtle distinction from standalone identifiers without rainbow noise |
 | Operators & punctuation | `ui.subtext` | `#575049` | Keeps structural syntax quieter than identifiers |

@@ -9,7 +9,7 @@
 <tspan fill="#805519">#[derive(Debug)]</tspan>
 </text>
 <text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">struct </tspan>
+<tspan fill="#3B668C">struct </tspan>
 <tspan fill="#546E7A">Vessel</tspan>
 <tspan fill="#575049"> {</tspan>
 </text>
@@ -27,7 +27,7 @@
 <tspan fill="#575049">}</tspan>
 </text>
 <text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">fn </tspan>
+<tspan fill="#3B668C">fn </tspan>
 <tspan fill="#286D9F">fire</tspan>
 <tspan fill="#2E2A26">(vessel: &amp;</tspan>
 <tspan fill="#546E7A">Vessel</tspan>
@@ -46,7 +46,7 @@
 <tspan fill="#2E2A26"></tspan>
 </text>
 <text x="44" y="405" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">fn </tspan>
+<tspan fill="#3B668C">fn </tspan>
 <tspan fill="#286D9F">inspect</tspan>
 <tspan fill="#2E2A26">(vessel: &amp;</tspan>
 <tspan fill="#546E7A">Vessel</tspan>
@@ -55,11 +55,11 @@
 <tspan fill="#575049"> {</tspan>
 </text>
 <text x="44" y="435" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">    let </tspan>
+<tspan fill="#3B668C">    let </tspan>
 <tspan fill="#2E2A26">name = &amp;vessel.name;</tspan>
 </text>
 <text x="44" y="465" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#146D70">    if </tspan>
+<tspan fill="#3B668C">    if </tspan>
 <tspan fill="#286D9F">fire</tspan>
 <tspan fill="#2E2A26">(vessel) {</tspan>
 </text>
