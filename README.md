@@ -12,6 +12,14 @@ A light color scheme for code, terminals, and the desktop.</p>
 
 ## Preview
 
+### Neovim · Python
+
+![Real Neovim screenshot showing Python code with Porcelain & Clay](assets/neovim-python.png)
+
+*Actual local Neovim screenshot, including current lint diagnostics. Appearance depends on font, terminal and installed plugins.*
+
+### Syntax illustration · Rust
+
 ![Rust code illustrating attributes, keywords, types, references, functions, fields, methods, strings and numbers](assets/code-rust.svg)
 
 *Illustration of Treesitter-style syntax roles, not a screenshot. Actual captures and colors depend on the parser and LSP. Rainbow brackets are not included or enabled.*
