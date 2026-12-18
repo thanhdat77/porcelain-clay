@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Porcelain &amp; Clay icon</title>
+  <desc id="desc">A terracotta ceramic vessel with a porcelain opening and a smoky blue glaze band on a warm porcelain background.</desc>
+  <rect width="512" height="512" rx="112" fill="#FAFAF7"/>
+  <path d="M182 148H330V196C330 218 374 246 374 294C374 356 326 390 256 390S138 356 138 294C138 246 182 218 182 196Z" fill="#9E5A3C"/>
+  <ellipse cx="256" cy="148" rx="74" ry="26" fill="#B59B80"/>
+  <ellipse cx="256" cy="148" rx="48" ry="12" fill="#FAFAF7"/>
+  <path d="M146 263C182 282 216 288 256 281C299 274 337 267 367 275C371 287 375 303 370 319C330 306 299 317 261 323C214 331 172 320 139 302C137 289 140 275 146 263Z" fill="#546E7A"/>
+</svg>

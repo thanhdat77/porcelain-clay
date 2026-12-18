@@ -7,17 +7,17 @@
 </text>
 <text x="44" y="135" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">type </tspan>
-<tspan fill="#546E7A">Glaze</tspan>
+<tspan fill="#39728A">Glaze</tspan>
 <tspan fill="#2E2A26"> = { name: </tspan>
-<tspan fill="#546E7A">string</tspan>
+<tspan fill="#39728A">string</tspan>
 <tspan fill="#2E2A26">; fired: </tspan>
-<tspan fill="#546E7A">boolean</tspan>
+<tspan fill="#39728A">boolean</tspan>
 <tspan fill="#575049"> };</tspan>
 </text>
 <text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">const </tspan>
 <tspan fill="#2E2A26">glazes: </tspan>
-<tspan fill="#546E7A">Glaze</tspan>
+<tspan fill="#39728A">Glaze</tspan>
 <tspan fill="#575049">[] = [</tspan>
 </text>
 <text x="44" y="195" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
@@ -40,18 +40,18 @@
 <text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">const </tspan>
 <tspan fill="#2E2A26">ready = glazes.</tspan>
-<tspan fill="#946956">filter</tspan>
+<tspan fill="#A15D49">filter</tspan>
 <tspan fill="#2E2A26">((glaze) =&gt; glaze.</tspan>
-<tspan fill="#946956">fired</tspan>
+<tspan fill="#187F83">fired</tspan>
 <tspan fill="#2E2A26">);</tspan>
 </text>
 <text x="44" y="315" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#187F83">console.</tspan>
-<tspan fill="#946956">log</tspan>
+<tspan fill="#A15D49">log</tspan>
 <tspan fill="#575049">(</tspan>
 <tspan fill="#287F52">&quot;Ready:&quot;</tspan>
 <tspan fill="#2E2A26">, ready.</tspan>
-<tspan fill="#946956">length</tspan>
+<tspan fill="#187F83">length</tspan>
 <tspan fill="#2E2A26">);</tspan>
 </text>
 </svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Porcelain &amp; Clay — Code to Clay</title>
+  <desc id="desc">Two opposing sculpted code braces suggest the contour of a ceramic vessel. Terracotta evokes fired clay; smoky blue evokes glaze. The open porcelain center represents the quiet canvas for code.</desc>
+  <rect width="512" height="512" fill="#FAFAF7"/>
+  <g fill="none" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M224 128C184 128 184 156 184 190V208C184 232 171 248 148 256C171 264 184 280 184 304V322C184 356 184 384 224 384" stroke="#9E5A3C"/>
+    <path d="M288 128C328 128 328 156 328 190V208C328 232 341 248 364 256C341 264 328 280 328 304V322C328 356 328 384 288 384" stroke="#546E7A"/>
+  </g>
+</svg>

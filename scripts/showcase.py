@@ -73,7 +73,7 @@ def render(p):
 def render_nested(p):
     ui = {k: v['hex'] for k, v in p['ui'].items()}
     sem = p['semantic']
-    rainbow = [sem['keyword'], sem['builtin'], sem['string'], sem['number'], ui['mark'], sem['method']]
+    rainbow = [sem['attribute'], sem['keyword'], sem['string'], sem['method'], sem['builtin'], sem['number']]
     lines = [
         'const kiln = {',
         '  schedule: {',

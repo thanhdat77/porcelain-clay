@@ -68,44 +68,44 @@
     "normal": {
       "black":   { "index": 0, "hex": "#2E2A26", "name": "Charcoal Clay" },
       "red":     { "index": 1, "hex": "#B84A39", "name": "Cinnabar Clay" },
-      "green":   { "index": 2, "hex": "#4E7A5B", "name": "Celadon Leaf" },
+      "green":   { "index": 2, "hex": "#287F52", "name": "Celadon Leaf" },
       "yellow":  { "index": 3, "hex": "#946728", "name": "Raw Ochre" },
-      "blue":    { "index": 4, "hex": "#3B668C", "name": "Cobalt Glaze" },
-      "magenta": { "index": 5, "hex": "#8C5675", "name": "Plum Glaze" },
-      "cyan":    { "index": 6, "hex": "#367373", "name": "Teal Glaze" },
+      "blue":    { "index": 4, "hex": "#256B9D", "name": "Cobalt Glaze" },
+      "magenta": { "index": 5, "hex": "#A03071", "name": "Plum Glaze" },
+      "cyan":    { "index": 6, "hex": "#187F83", "name": "Teal Glaze" },
       "white":   { "index": 7, "hex": "#575049", "name": "Kiln Ash" }
     },
     "bright": {
-      "black":   { "index": 8,  "hex": "#7A7066", "name": "Warm Stone" },
-      "red":     { "index": 9,  "hex": "#A13828", "name": "Deep Cinnabar" },
-      "green":   { "index": 10, "hex": "#3B6B49", "name": "Deep Celadon" },
-      "yellow":  { "index": 11, "hex": "#805519", "name": "Fired Ochre" },
-      "blue":    { "index": 12, "hex": "#2A547A", "name": "Deep Cobalt" },
-      "magenta": { "index": 13, "hex": "#7A3F61", "name": "Deep Plum" },
-      "cyan":    { "index": 14, "hex": "#266161", "name": "Deep Teal" },
-      "white":   { "index": 15, "hex": "#2E2A26", "name": "Charcoal Ink" }
+      "black":   { "index": 8,  "hex": "#5C5956", "name": "Bright Charcoal" },
+      "red":     { "index": 9,  "hex": "#C87265", "name": "Bright Cinnabar" },
+      "green":   { "index": 10, "hex": "#579B78", "name": "Bright Celadon" },
+      "yellow":  { "index": 11, "hex": "#AC8857", "name": "Bright Ochre" },
+      "blue":    { "index": 12, "hex": "#558CB3", "name": "Bright Cobalt" },
+      "magenta": { "index": 13, "hex": "#B55E90", "name": "Bright Plum" },
+      "cyan":    { "index": 14, "hex": "#4B9B9E", "name": "Bright Teal" },
+      "white":   { "index": 15, "hex": "#7C7671", "name": "Bright Ash" }
     }
   },
   "semantic": {
     "cursor": "#9E5A3C",
     "cursor_text": "#FAFAF7",
     "keyword": "#256B9D",
-    "function": "#946956",
-    "method": "#946956",
+    "function": "#A15D49",
+    "method": "#A15D49",
     "string": "#287F52",
     "number": "#A03071",
     "constant": "#A03071",
-    "type": "#546E7A",
+    "type": "#39728A",
     "builtin": "#187F83",
     "parameter": "#805519",
     "attribute": "#925174",
-    "property": "#946956",
+    "property": "#187F83",
     "operator": "#575049",
     "comment": "#7A7066",
     "error": "#B84A39",
     "warning": "#946728",
-    "info": "#3B668C",
-    "hint": "#367373",
-    "ok": "#4E7A5B"
+    "info": "#256B9D",
+    "hint": "#187F83",
+    "ok": "#287F52"
   }
 }

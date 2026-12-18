@@ -9,31 +9,31 @@
 <tspan fill="#256B9D">from </tspan>
 <tspan fill="#187F83">dataclasses </tspan>
 <tspan fill="#256B9D">import </tspan>
-<tspan fill="#546E7A">dataclass</tspan>
+<tspan fill="#39728A">dataclass</tspan>
 </text>
 <text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#805519">@dataclass</tspan>
 </text>
 <text x="44" y="195" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">class </tspan>
-<tspan fill="#546E7A">Vessel</tspan>
+<tspan fill="#39728A">Vessel</tspan>
 <tspan fill="#575049">:</tspan>
 </text>
 <text x="44" y="225" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">    name: </tspan>
-<tspan fill="#546E7A">str</tspan>
+<tspan fill="#39728A">str</tspan>
 </text>
 <text x="44" y="255" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">    temperature: </tspan>
-<tspan fill="#546E7A">int</tspan>
+<tspan fill="#39728A">int</tspan>
 <tspan fill="#575049"> = </tspan>
 <tspan fill="#A03071">1280</tspan>
 </text>
 <text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">    def </tspan>
-<tspan fill="#946956">ready</tspan>
+<tspan fill="#A15D49">ready</tspan>
 <tspan fill="#575049">(self) -&gt; </tspan>
-<tspan fill="#546E7A">bool</tspan>
+<tspan fill="#39728A">bool</tspan>
 <tspan fill="#575049">:</tspan>
 </text>
 <text x="44" y="315" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
@@ -42,7 +42,7 @@
 <tspan fill="#A03071">1200</tspan>
 </text>
 <text x="44" y="345" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
-<tspan fill="#946956">print</tspan>
+<tspan fill="#A15D49">print</tspan>
 <tspan fill="#575049">(</tspan>
 <tspan fill="#287F52">&quot;glaze is ready&quot;</tspan>
 <tspan fill="#575049">)</tspan>

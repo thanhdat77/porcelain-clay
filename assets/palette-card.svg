@@ -53,80 +53,83 @@
       <text x="760" y="259" fill="#7A7066" font-size="12" font-family="ui-monospace, monospace">#575049</text>
     </g>
     <text x="24" y="302" fill="#2E2A26" font-size="15" font-weight="700">Code / semantic roles</text>
-    <rect x="24" y="318" width="140" height="42" rx="6" fill="#256B9D"/>
+    <rect x="24" y="318" width="120" height="42" rx="6" fill="#256B9D"/>
     <text x="24" y="379" fill="#2E2A26" font-size="12">keyword</text>
     <text x="24" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#256B9D</text>
-    <rect x="177" y="318" width="140" height="42" rx="6" fill="#946956"/>
-    <text x="177" y="379" fill="#2E2A26" font-size="12">function</text>
-    <text x="177" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#946956</text>
-    <rect x="330" y="318" width="140" height="42" rx="6" fill="#287F52"/>
-    <text x="330" y="379" fill="#2E2A26" font-size="12">string</text>
-    <text x="330" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#287F52</text>
-    <rect x="483" y="318" width="140" height="42" rx="6" fill="#A03071"/>
-    <text x="483" y="379" fill="#2E2A26" font-size="12">constant</text>
-    <text x="483" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#A03071</text>
-    <rect x="636" y="318" width="140" height="42" rx="6" fill="#925174"/>
-    <text x="636" y="379" fill="#2E2A26" font-size="12">attribute</text>
-    <text x="636" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#925174</text>
-    <rect x="789" y="318" width="140" height="42" rx="6" fill="#187F83"/>
-    <text x="789" y="379" fill="#2E2A26" font-size="12">builtin</text>
-    <text x="789" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#187F83</text>
+    <rect x="155" y="318" width="120" height="42" rx="6" fill="#A15D49"/>
+    <text x="155" y="379" fill="#2E2A26" font-size="12">function</text>
+    <text x="155" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#A15D49</text>
+    <rect x="286" y="318" width="120" height="42" rx="6" fill="#39728A"/>
+    <text x="286" y="379" fill="#2E2A26" font-size="12">type</text>
+    <text x="286" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#39728A</text>
+    <rect x="417" y="318" width="120" height="42" rx="6" fill="#287F52"/>
+    <text x="417" y="379" fill="#2E2A26" font-size="12">string</text>
+    <text x="417" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#287F52</text>
+    <rect x="548" y="318" width="120" height="42" rx="6" fill="#A03071"/>
+    <text x="548" y="379" fill="#2E2A26" font-size="12">constant</text>
+    <text x="548" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#A03071</text>
+    <rect x="679" y="318" width="120" height="42" rx="6" fill="#925174"/>
+    <text x="679" y="379" fill="#2E2A26" font-size="12">attribute</text>
+    <text x="679" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#925174</text>
+    <rect x="810" y="318" width="120" height="42" rx="6" fill="#187F83"/>
+    <text x="810" y="379" fill="#2E2A26" font-size="12">builtin</text>
+    <text x="810" y="396" fill="#7A7066" font-size="11" font-family="ui-monospace, monospace">#187F83</text>
     <text x="24" y="430" fill="#2E2A26" font-size="15" font-weight="700">Terminal ANSI 0–15 (normal / bright)</text>
     <g>
       <rect x="24" y="446" width="104" height="42" rx="6" fill="#2E2A26" stroke="#D6CEC2"/>
-      <rect x="24" y="494" width="104" height="42" rx="6" fill="#7A7066" stroke="#D6CEC2"/>
+      <rect x="24" y="494" width="104" height="42" rx="6" fill="#5C5956" stroke="#D6CEC2"/>
       <text x="24" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">Black</text>
       <text x="24" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#2E2A26</text>
-      <text x="24" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#7A7066</text>
+      <text x="24" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#5C5956</text>
     </g>
     <g>
       <rect x="139" y="446" width="104" height="42" rx="6" fill="#B84A39" stroke="#D6CEC2"/>
-      <rect x="139" y="494" width="104" height="42" rx="6" fill="#A13828" stroke="#D6CEC2"/>
+      <rect x="139" y="494" width="104" height="42" rx="6" fill="#C87265" stroke="#D6CEC2"/>
       <text x="139" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">Red</text>
       <text x="139" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#B84A39</text>
-      <text x="139" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#A13828</text>
+      <text x="139" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#C87265</text>
     </g>
     <g>
-      <rect x="254" y="446" width="104" height="42" rx="6" fill="#4E7A5B" stroke="#D6CEC2"/>
-      <rect x="254" y="494" width="104" height="42" rx="6" fill="#3B6B49" stroke="#D6CEC2"/>
+      <rect x="254" y="446" width="104" height="42" rx="6" fill="#287F52" stroke="#D6CEC2"/>
+      <rect x="254" y="494" width="104" height="42" rx="6" fill="#579B78" stroke="#D6CEC2"/>
       <text x="254" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">Green</text>
-      <text x="254" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#4E7A5B</text>
-      <text x="254" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#3B6B49</text>
+      <text x="254" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#287F52</text>
+      <text x="254" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#579B78</text>
     </g>
     <g>
       <rect x="369" y="446" width="104" height="42" rx="6" fill="#946728" stroke="#D6CEC2"/>
-      <rect x="369" y="494" width="104" height="42" rx="6" fill="#805519" stroke="#D6CEC2"/>
+      <rect x="369" y="494" width="104" height="42" rx="6" fill="#AC8857" stroke="#D6CEC2"/>
       <text x="369" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">Yellow</text>
       <text x="369" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#946728</text>
-      <text x="369" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#805519</text>
+      <text x="369" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#AC8857</text>
     </g>
     <g>
-      <rect x="484" y="446" width="104" height="42" rx="6" fill="#3B668C" stroke="#D6CEC2"/>
-      <rect x="484" y="494" width="104" height="42" rx="6" fill="#2A547A" stroke="#D6CEC2"/>
+      <rect x="484" y="446" width="104" height="42" rx="6" fill="#256B9D" stroke="#D6CEC2"/>
+      <rect x="484" y="494" width="104" height="42" rx="6" fill="#558CB3" stroke="#D6CEC2"/>
       <text x="484" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">Blue</text>
-      <text x="484" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#3B668C</text>
-      <text x="484" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#2A547A</text>
+      <text x="484" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#256B9D</text>
+      <text x="484" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#558CB3</text>
     </g>
     <g>
-      <rect x="599" y="446" width="104" height="42" rx="6" fill="#8C5675" stroke="#D6CEC2"/>
-      <rect x="599" y="494" width="104" height="42" rx="6" fill="#7A3F61" stroke="#D6CEC2"/>
+      <rect x="599" y="446" width="104" height="42" rx="6" fill="#A03071" stroke="#D6CEC2"/>
+      <rect x="599" y="494" width="104" height="42" rx="6" fill="#B55E90" stroke="#D6CEC2"/>
       <text x="599" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">Magenta</text>
-      <text x="599" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#8C5675</text>
-      <text x="599" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#7A3F61</text>
+      <text x="599" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#A03071</text>
+      <text x="599" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#B55E90</text>
     </g>
     <g>
-      <rect x="714" y="446" width="104" height="42" rx="6" fill="#367373" stroke="#D6CEC2"/>
-      <rect x="714" y="494" width="104" height="42" rx="6" fill="#266161" stroke="#D6CEC2"/>
+      <rect x="714" y="446" width="104" height="42" rx="6" fill="#187F83" stroke="#D6CEC2"/>
+      <rect x="714" y="494" width="104" height="42" rx="6" fill="#4B9B9E" stroke="#D6CEC2"/>
       <text x="714" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">Cyan</text>
-      <text x="714" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#367373</text>
-      <text x="714" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#266161</text>
+      <text x="714" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#187F83</text>
+      <text x="714" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#4B9B9E</text>
     </g>
     <g>
       <rect x="829" y="446" width="104" height="42" rx="6" fill="#575049" stroke="#D6CEC2"/>
-      <rect x="829" y="494" width="104" height="42" rx="6" fill="#2E2A26" stroke="#D6CEC2"/>
+      <rect x="829" y="494" width="104" height="42" rx="6" fill="#7C7671" stroke="#D6CEC2"/>
       <text x="829" y="555" fill="#2E2A26" font-size="12.5" font-weight="600">White</text>
       <text x="829" y="572" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#575049</text>
-      <text x="829" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#2E2A26</text>
+      <text x="829" y="587" fill="#7A7066" font-size="10" font-family="ui-monospace, monospace">#7C7671</text>
     </g>
   </g>
 </svg>

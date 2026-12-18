@@ -11,7 +11,7 @@
 <text x="196.0" y="140" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">l</text>
 <text x="209.25" y="140" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">n</text>
 <text x="235.75" y="140" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">=</text>
-<text x="262.25" y="140" fill="#256B9D" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
+<text x="262.25" y="140" fill="#925174" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
 <text x="116.5" y="169" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">s</text>
 <text x="129.75" y="169" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">c</text>
 <text x="143.0" y="169" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">h</text>
@@ -21,7 +21,7 @@
 <text x="196.0" y="169" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">l</text>
 <text x="209.25" y="169" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">e</text>
 <text x="222.5" y="169" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">:</text>
-<text x="249.0" y="169" fill="#187F83" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
+<text x="249.0" y="169" fill="#256B9D" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
 <text x="143.0" y="198" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">s</text>
 <text x="156.25" y="198" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">t</text>
 <text x="169.5" y="198" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">a</text>
@@ -30,7 +30,7 @@
 <text x="209.25" y="198" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">s</text>
 <text x="222.5" y="198" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">:</text>
 <text x="249.0" y="198" fill="#287F52" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">[</text>
-<text x="169.5" y="227" fill="#A03071" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
+<text x="169.5" y="227" fill="#A15D49" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
 <text x="196.0" y="256" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">t</text>
 <text x="209.25" y="256" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">e</text>
 <text x="222.5" y="256" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">m</text>
@@ -89,8 +89,8 @@
 <text x="355.0" y="343" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">e</text>
 <text x="368.25" y="343" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">c</text>
 <text x="381.5" y="343" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">t</text>
-<text x="394.75" y="343" fill="#546E7A" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">(</text>
-<text x="408.0" y="343" fill="#946956" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
+<text x="394.75" y="343" fill="#187F83" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">(</text>
+<text x="408.0" y="343" fill="#A03071" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">{</text>
 <text x="222.5" y="372" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">t</text>
 <text x="235.75" y="372" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">a</text>
 <text x="249.0" y="372" fill="#2E2A26" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">g</text>
@@ -139,16 +139,16 @@
 <text x="633.25" y="401" fill="#287F52" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">s</text>
 <text x="646.5" y="401" fill="#287F52" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">&quot;</text>
 <text x="659.75" y="401" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
-<text x="196.0" y="430" fill="#946956" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
-<text x="209.25" y="430" fill="#546E7A" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">)</text>
+<text x="196.0" y="430" fill="#A03071" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
+<text x="209.25" y="430" fill="#187F83" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">)</text>
 <text x="222.5" y="430" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
-<text x="169.5" y="459" fill="#A03071" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
+<text x="169.5" y="459" fill="#A15D49" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
 <text x="182.75" y="459" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
 <text x="143.0" y="488" fill="#287F52" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">]</text>
 <text x="156.25" y="488" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
-<text x="116.5" y="517" fill="#187F83" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
+<text x="116.5" y="517" fill="#256B9D" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
 <text x="129.75" y="517" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">,</text>
-<text x="90.0" y="546" fill="#256B9D" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
+<text x="90.0" y="546" fill="#925174" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">}</text>
 <text x="103.25" y="546" fill="#575049" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">;</text>
 <text x="90.0" y="575" fill="#7A7066" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">/</text>
 <text x="103.25" y="575" fill="#7A7066" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">/</text>
@@ -194,17 +194,17 @@
 <text x="739.25" y="575" fill="#7A7066" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">o</text>
 <text x="752.5" y="575" fill="#7A7066" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">r</text>
 <text x="765.75" y="575" fill="#7A7066" font-family="DejaVu Sans Mono, monospace" font-size="22" xml:space="preserve">.</text>
-<rect x="28" y="630" width="185" height="8" rx="4" fill="#256B9D"/>
-<text x="28" y="664" fill="#256B9D" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 1 #256B9D</text>
-<rect x="235" y="630" width="185" height="8" rx="4" fill="#187F83"/>
-<text x="235" y="664" fill="#187F83" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 2 #187F83</text>
+<rect x="28" y="630" width="185" height="8" rx="4" fill="#925174"/>
+<text x="28" y="664" fill="#925174" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 1 #925174</text>
+<rect x="235" y="630" width="185" height="8" rx="4" fill="#256B9D"/>
+<text x="235" y="664" fill="#256B9D" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 2 #256B9D</text>
 <rect x="442" y="630" width="185" height="8" rx="4" fill="#287F52"/>
 <text x="442" y="664" fill="#287F52" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 3 #287F52</text>
-<rect x="649" y="630" width="185" height="8" rx="4" fill="#A03071"/>
-<text x="649" y="664" fill="#A03071" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 4 #A03071</text>
-<rect x="856" y="630" width="185" height="8" rx="4" fill="#546E7A"/>
-<text x="856" y="664" fill="#546E7A" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 5 #546E7A</text>
-<rect x="1063" y="630" width="185" height="8" rx="4" fill="#946956"/>
-<text x="1063" y="664" fill="#946956" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 6 #946956</text>
+<rect x="649" y="630" width="185" height="8" rx="4" fill="#A15D49"/>
+<text x="649" y="664" fill="#A15D49" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 4 #A15D49</text>
+<rect x="856" y="630" width="185" height="8" rx="4" fill="#187F83"/>
+<text x="856" y="664" fill="#187F83" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 5 #187F83</text>
+<rect x="1063" y="630" width="185" height="8" rx="4" fill="#A03071"/>
+<text x="1063" y="664" fill="#A03071" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">Level 6 #A03071</text>
 <text x="28" y="714" fill="#7A7066" font-family="DejaVu Sans Mono, monospace" font-size="14" xml:space="preserve">No plugin installed or enabled by this preview. Brackets inside quoted strings stay string-colored.</text>
 </svg>

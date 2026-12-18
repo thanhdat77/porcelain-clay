@@ -63,11 +63,11 @@ def render_palette_svg(p: dict) -> str:
         )
 
     lines.append(f'    <text x="24" y="302" fill="{ui["text"]["hex"]}" font-size="15" font-weight="700">Code / semantic roles</text>')
-    for idx, key in enumerate(("keyword", "function", "string", "constant", "attribute", "builtin")):
-        x = 24 + idx * 153
+    for idx, key in enumerate(("keyword", "function", "type", "string", "constant", "attribute", "builtin")):
+        x = 24 + idx * 131
         color = p["semantic"][key]
         lines.extend([
-            f'    <rect x="{x}" y="318" width="140" height="42" rx="6" fill="{color}"/>',
+            f'    <rect x="{x}" y="318" width="120" height="42" rx="6" fill="{color}"/>',
             f'    <text x="{x}" y="379" fill="{ui["text"]["hex"]}" font-size="12">{key}</text>',
             f'    <text x="{x}" y="396" fill="{ui["muted"]["hex"]}" font-size="11" font-family="ui-monospace, monospace">{color}</text>',
         ])

@@ -10,17 +10,17 @@
 </text>
 <text x="44" y="165" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">struct </tspan>
-<tspan fill="#546E7A">Vessel</tspan>
+<tspan fill="#39728A">Vessel</tspan>
 <tspan fill="#575049"> {</tspan>
 </text>
 <text x="44" y="195" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">    name: </tspan>
-<tspan fill="#546E7A">String</tspan>
+<tspan fill="#39728A">String</tspan>
 <tspan fill="#575049">,</tspan>
 </text>
 <text x="44" y="225" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">    temperature: </tspan>
-<tspan fill="#546E7A">u16</tspan>
+<tspan fill="#39728A">u16</tspan>
 <tspan fill="#575049">,</tspan>
 </text>
 <text x="44" y="255" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
@@ -28,16 +28,16 @@
 </text>
 <text x="44" y="285" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">fn </tspan>
-<tspan fill="#946956">fire</tspan>
+<tspan fill="#A15D49">fire</tspan>
 <tspan fill="#2E2A26">(vessel: &amp;</tspan>
-<tspan fill="#546E7A">Vessel</tspan>
+<tspan fill="#39728A">Vessel</tspan>
 <tspan fill="#575049">) -&gt; </tspan>
-<tspan fill="#546E7A">bool</tspan>
+<tspan fill="#39728A">bool</tspan>
 <tspan fill="#575049"> {</tspan>
 </text>
 <text x="44" y="315" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">    vessel.</tspan>
-<tspan fill="#946956">temperature</tspan>
+<tspan fill="#187F83">temperature</tspan>
 <tspan fill="#2E2A26"> &gt;= </tspan>
 <tspan fill="#A03071">1200</tspan>
 </text>
@@ -49,22 +49,22 @@
 </text>
 <text x="44" y="405" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">fn </tspan>
-<tspan fill="#946956">inspect</tspan>
+<tspan fill="#A15D49">inspect</tspan>
 <tspan fill="#2E2A26">(vessel: &amp;</tspan>
-<tspan fill="#546E7A">Vessel</tspan>
+<tspan fill="#39728A">Vessel</tspan>
 <tspan fill="#575049">) -&gt; &amp;</tspan>
-<tspan fill="#546E7A">str</tspan>
+<tspan fill="#39728A">str</tspan>
 <tspan fill="#575049"> {</tspan>
 </text>
 <text x="44" y="435" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">    let </tspan>
 <tspan fill="#2E2A26">name = &amp;vessel.</tspan>
-<tspan fill="#946956">name</tspan>
+<tspan fill="#187F83">name</tspan>
 <tspan fill="#2E2A26">;</tspan>
 </text>
 <text x="44" y="465" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#256B9D">    if </tspan>
-<tspan fill="#946956">fire</tspan>
+<tspan fill="#A15D49">fire</tspan>
 <tspan fill="#2E2A26">(vessel) {</tspan>
 </text>
 <text x="44" y="495" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
@@ -78,7 +78,7 @@
 </text>
 <text x="44" y="555" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
 <tspan fill="#2E2A26">    name.</tspan>
-<tspan fill="#946956">as_str</tspan>
+<tspan fill="#A15D49">as_str</tspan>
 <tspan fill="#575049">()</tspan>
 </text>
 <text x="44" y="585" font-family="DejaVu Sans Mono, monospace" font-size="18" xml:space="preserve">
